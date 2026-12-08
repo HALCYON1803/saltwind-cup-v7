@@ -1,0 +1,26 @@
+/* Saltwind Cup — the page chrome is deliberately plain: the canvas is
+   the game, and nothing around it competes with the dusk. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14102a;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+}
+canvas {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  max-width: 100vw;
+  max-height: calc(100vw * 0.625);
+}
+#hint {
+  margin: 10px 0 0;
+  color: #f2e6c9;
+  font: 14px/1.5 Verdana, sans-serif;
+  text-align: center;
+}
